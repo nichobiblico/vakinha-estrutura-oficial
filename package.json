@@ -2,8 +2,7 @@
   "name": "vakinha-estrutura-oficial",
   "version": "1.0.0",
   "description": "Página de campanha solidária com processamento PIX via SelectusPay",
-  "main": "server.js",
   "scripts": {
-    "start": "node server.js"
+    "dev": "node dev-server.js"
   }
 }
